@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" data-theme="espresso">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solenne Café | Iced drinks, made to order</title>
+<link rel="icon" type="image/x-icon" href="/favicon.ico" />
+<meta name="description" content="Four layered iced drinks from Solenne, a small café.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="hero" id="hero">
+  <div class="backdrop" aria-hidden="true">
+    <i data-for="espresso"></i><i data-for="matcha"></i><i data-for="strawberry"></i><i data-for="blueberry"></i>
+  </div>
+  <div class="word" aria-hidden="true">
+    <span data-for="espresso">Espresso</span><span data-for="matcha">Matcha</span><span data-for="strawberry">Strawberry</span><span data-for="blueberry">Blueberry</span>
+  </div>
+  <div class="garnish" id="garnish" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="logo" href="#" data-nav="home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16h18M7 16a5 5 0 0 1 10 0M12 5v3M5 8.5l2 2M19 8.5l-2 2M7 19.5h10"/></svg>
+      Solenne
+    </a>
+    <nav aria-label="Main">
+      <a href="#" data-nav="home" aria-current="page">Home</a>
+      <a href="#drinks" data-nav="drinks">Our Drinks</a>
+      <a href="#story" data-nav="story">Our Story</a>
+      <a href="#visit" data-nav="visit">Visit Us</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <section class="copy">
+      <h1 aria-live="polite"><span class="swap" style="--i:0" data-t="line1">Iced Latte</span><span class="swap" style="--i:1" data-t="line2">&amp; Double Espresso</span></h1>
+      <div class="details">
+        <p class="desc swap" style="--i:2" data-t="desc">Two shots of house espresso poured over cold milk and clear ice. Silky, balanced and gently sweet.</p>
+        <ul class="ingredients swap" style="--i:3" data-t="ingredients" aria-label="Ingredients"><li>Double espresso</li><li>Whole milk</li><li>Caramel</li><li>Cocoa cream</li></ul>
+        <div class="action swap" style="--i:4">
+          <button class="cta" id="order" type="button">Order this drink</button>
+          <span class="price" data-t="price">₹320</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="stage" id="stage"><i class="halo"></i><i class="shadow"></i></div>
+
+    <aside class="side">
+      <p class="tagline swap" style="--i:1" data-t="tagline">Pulled fresh, poured cold</p>
+      <p class="note swap" style="--i:2" data-t="note">Small-batch espresso over crystal-clear ice, made when you order.</p>
+      <div class="picker" role="radiogroup" aria-label="Choose your drink">
+        <button type="button" role="radio" data-drink="espresso" aria-checked="true" tabindex="0"><span class="slot"></span><span class="name">Espresso</span></button>
+        <button type="button" role="radio" data-drink="matcha" aria-checked="false" tabindex="-1"><span class="slot"></span><span class="name">Matcha</span></button>
+        <button type="button" role="radio" data-drink="strawberry" aria-checked="false" tabindex="-1"><span class="slot"></span><span class="name">Strawberry</span></button>
+        <button type="button" role="radio" data-drink="blueberry" aria-checked="false" tabindex="-1"><span class="slot"></span><span class="name">Blueberry</span></button>
+      </div>
+    </aside>
+  </main>
+
+  <div class="drinks" id="drinks-layer">
+    <img data-drink="espresso" src="assets/espresso.webp" alt="Iced latte with espresso, whipped cream and coffee beans" draggable="false">
+    <img data-drink="matcha" src="assets/matcha.webp" alt="Iced matcha with whipped cream and mint" draggable="false">
+    <img data-drink="strawberry" src="assets/strawberry.webp" alt="Iced strawberry milk with whipped cream and a strawberry" draggable="false">
+    <img data-drink="blueberry" src="assets/blueberry.webp" alt="Iced blueberry milk with whipped cream and blueberries" draggable="false">
+  </div>
+</div>
+
+<dialog id="panel" aria-labelledby="panel-title">
+  <form method="dialog"><button class="close" aria-label="Close">Close</button></form>
+  <h2 id="panel-title"></h2>
+  <div id="panel-body"></div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
