@@ -256,7 +256,14 @@ const PANELS = {
   ],
   story: () => [
     "Our story",
-    "<p>Solenne began with one espresso machine and a freezer full of very clear ice. We still make every drink in small batches, one glass at a time.</p><p>Fruit is cooked down in the morning, tea is whisked to order and coffee is pulled when you ask for it.</p>",
+    `<p>Solenne began with one espresso machine and a freezer full of very clear ice. We still make every drink in small batches, one glass at a time.</p>
+     <p>Fruit is cooked down in the morning, tea is whisked to order and coffee is pulled when you ask for it.</p>
+     <p style="margin:0; font-size:0.82rem; color:#C49A45;">
+       Bringing businesses to life online — by
+       <a href="https://velcodex.com" target="_blank" rel="noopener noreferrer" class="credit-link">
+         Velcodex
+       </a>
+     </p>`,
   ],
   visit: () => [
     "Visit us",

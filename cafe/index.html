@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Solenne Café | Iced drinks, made to order</title>
-<link rel="icon" type="image/x-icon" href="/favicon.ico" />
+<link rel="icon" type="image/webp" href="/assets/float-leaf.webp">
 <meta name="description" content="Four layered iced drinks from Solenne, a small café.">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -38,7 +38,7 @@
         <p class="desc swap" style="--i:2" data-t="desc">Two shots of house espresso poured over cold milk and clear ice. Silky, balanced and gently sweet.</p>
         <ul class="ingredients swap" style="--i:3" data-t="ingredients" aria-label="Ingredients"><li>Double espresso</li><li>Whole milk</li><li>Caramel</li><li>Cocoa cream</li></ul>
         <div class="action swap" style="--i:4">
-          <button class="cta" id="order" type="button">Order this drink</button>
+          <button class="cta" id="order" type="button" data-wa="919326038974">Order this drink</button>
           <span class="price" data-t="price">₹320</span>
         </div>
       </div>
@@ -66,6 +66,7 @@
   </div>
 </div>
 
+
 <dialog id="panel" aria-labelledby="panel-title">
   <form method="dialog"><button class="close" aria-label="Close">Close</button></form>
   <h2 id="panel-title"></h2>
@@ -73,5 +74,14 @@
 </dialog>
 
 <script src="script.js"></script>
+<script>
+  document.getElementById("order")?.addEventListener("click", (e) => {
+    const b = e.currentTarget;
+    const drink = document.querySelector("h1")?.textContent.trim() || "drink";
+    const price = b.closest(".action")?.querySelector(".price")?.textContent.trim() || "";
+    const msg = `Hi, order ${drink}${price ? ` (${price})` : ""}`;
+    window.open(`https://wa.me/${b.dataset.wa}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+  });
+</script>
 </body>
 </html>
